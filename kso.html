@@ -182,15 +182,15 @@
     </div>
 
     <h1>KSO</h1>
-    <p>Tap the button to keep awake, with an optional auto-shutoff timer.</p>
+    <!-- <p>Tap the button to keep, with an optional timer.</p> -->
     
     <button type="button" id="wakeToggle" class="toggle-btn" aria-pressed="false">OFF</button>
     
-    <div class="status" id="statusText">Lock is <span>normal</span></div>
+    <!-- <div class="status" id="statusText">KSO is <span>off</span></div> -->
     <div class="countdown-display" id="countdownDisplay"></div>
 
     <div class="timer-controls">
-      <span class="timer-label">Auto-off timer:</span>
+      <span class="timer-label">Timer:</span>
       <div class="presets" id="presetButtons">
         <button type="button" class="preset-btn selected" data-minutes="0">Always On</button>
         <button type="button" class="preset-btn" data-minutes="15">15m</button>
@@ -336,7 +336,7 @@
       toggleBtn.textContent = 'ON';
       toggleBtn.classList.add('active');
       toggleBtn.setAttribute('aria-pressed', 'true');
-      statusText.innerHTML = 'KSO will <span>stay awake</span>';
+      // statusText.innerHTML = 'KSO is <span>on</span>';
       startCountdown();
     }
 
@@ -348,7 +348,7 @@
       toggleBtn.textContent = 'OFF';
       toggleBtn.classList.remove('active');
       toggleBtn.setAttribute('aria-pressed', 'false');
-      statusText.innerHTML = 'KSO lock is <span>normal</span>';
+      // statusText.innerHTML = 'KSO is <span>off</span>';
     }
 
     toggleBtn.addEventListener('click', () => {
@@ -357,7 +357,7 @@
       } else {
         turnOn();
       }
-});
+  });
 // 5. Preset & Custom Duration Selection
 function selectDuration(minutes) {
 selectedMinutes = minutes;
